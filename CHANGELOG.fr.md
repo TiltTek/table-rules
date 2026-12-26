@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7c3dcf9f2549a89be6714311b48864eed7f4b4ddec3939f8f627370611ac5ac4 -->
+<!-- phil-dev source-sha256=b2408d6f5a04aac5922688b5f875c483b0d651a2dfeb00bbc611805793fa7a39 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,17 @@ Tous les changements notables de `tilttek/table-rules` seront consignés dans ce
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Le texte d'une règle et la note d'une version étaient coupés en toutes leurs lignes avant que les lignes soient
+  comptées : un texte d'un million de lignes courtes prenait des dizaines de mégaoctets. Les lignes sont maintenant
+  comptées d'abord.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
